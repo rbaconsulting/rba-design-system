@@ -7,7 +7,7 @@
 # site not be findable at all: an internal brand system, on a personal GitHub
 # account, indexed under a name anyone can guess.
 #
-# Google currently returns nothing for site:ahickey-rba.github.io. That is luck, not
+# Google currently returns nothing for site:rbaconsulting.github.io. That is luck, not
 # policy — nothing public links here yet. The moment something does, the crawl
 # follows. This file is the policy.
 #

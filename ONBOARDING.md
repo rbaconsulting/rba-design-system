@@ -67,9 +67,8 @@ Connect, RBA's design system: brand foundations plus a downloadable asset librar
 Five HTML pages, one stylesheet, one script. **No build step, no dependencies, no package
 manager, no npm install.** If you can edit a file and refresh a browser, you can work on it.
 
-- **Live site** — https://ahickey-rba.github.io/rba-design-system/index.html
-- **Repo** — `ahickey-rba/rba-design-system` (canonical; this is the one that publishes)
-- **Mirror** — `adamdhickey-collab/rba-design-system`, a private backup copy. Don't work there.
+- **Live site** — https://rbaconsulting.github.io/rba-design-system/index.html
+- **Repo** — `rbaconsulting/rba-design-system` (canonical; private repo, but the Pages site is public to anyone with the URL until we move to GitHub Enterprise Cloud)
 
 | Page | What's on it |
 |---|---|

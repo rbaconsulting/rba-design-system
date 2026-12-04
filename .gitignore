@@ -22,3 +22,7 @@
 
 # Adobe Stock API key. A credential — never commit it.
 /.adobe-stock-key
+
+# Python bytecode from tools/*.py. Regenerated on every run, never source.
+__pycache__/
+*.pyc
